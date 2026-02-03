@@ -1,0 +1,6 @@
+{
+    "dbt.dbtIntegration": "core",
+    "dbt.enableNewLineagePanel": true,
+    "dbt.perspectiveTheme": "Pro Dark",
+    "dbt.lineage.defaultExpansion": 4
+}
